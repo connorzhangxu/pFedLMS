@@ -1,0 +1,7 @@
+# Choose a matching torch/torchvision build for your CPU or CUDA system.
+torch
+torchvision
+numpy
+scipy
+h5py
+Pillow
